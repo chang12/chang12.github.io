@@ -5,7 +5,7 @@
 # Name of your site (displayed in the header)
 name: Changhyun Lee
 
-# Short bio or description (used in the page titles, meta description and feed)
+# Short bio or description (used in the meta description and feed)
 # 비워 두거나 지우면 GitHub Pages 가 repo 의 description 을 대신 넣는다
 description: ""
 
