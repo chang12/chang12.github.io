@@ -19,10 +19,6 @@ navigation:
     url: /
   - name: About
     url: /about
-  - name: Tags
-    url: /tags
-  - name: Theme
-    url: https://github.com/AWEEKJ/kiko-now
 
 # Includes an icon in the footer for each username you enter
 footer-links:
