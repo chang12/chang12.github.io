@@ -371,17 +371,6 @@ nav {
   }
 }
 
-// Posts
-.posts > .post {
-  padding-bottom: 2em;
-  border-bottom: 1px solid $divider-color;
-}
-
-.posts > .post:last-child {
-  padding-bottom: 1em;
-  border-bottom: none;
-}
-
 .post {
   h1 {
     margin-bottom: .1em;
@@ -419,10 +408,6 @@ nav {
 
   .comments {
     margin-top: 10px;
-  }
-
-  .read-more {
-    font-size: 15px;
   }
 }
 
