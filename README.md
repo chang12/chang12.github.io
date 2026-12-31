@@ -28,7 +28,7 @@ Your Jekyll blog will often be viewable immediately at <https://yourgithubuserna
 
 ### Step 2) Customize and view your site
 
-Enter your site name, description, avatar and many other options by editing the _config.yml file. You can easily turn on Google Analytics tracking, Disqus commenting and social icons here too.
+Enter your site name and many other options by editing the _config.yml file. You can easily turn on Google Analytics tracking, Disqus commenting and social icons here too.
 
 Making a change to _config.yml (or any file in your repository) will force GitHub Pages to rebuild your site with jekyll. Your rebuilt site will be viewable a few seconds later at <https://yourgithubusername.github.io> - if not, give it ten minutes as GitHub suggests and it'll appear soon
 
@@ -79,7 +79,6 @@ It covers:
 ✓ Disqus commenting  
 ✓ Google Analytics integration  
 ✓ SVG social icons for your footer  
-✓ 3 http requests, including your avatar  
 
 ✘ No installing dependencies
 ✘ No need to set up local development  
